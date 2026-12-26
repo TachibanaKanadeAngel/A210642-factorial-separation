@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.olean
+*.olean.*
+*.ilean
+*.exe
+*.o
+*.obj
+*.bin
+*.zip
+replay-*/
+.lake/
+.idea/
+.vscode/
+.DS_Store

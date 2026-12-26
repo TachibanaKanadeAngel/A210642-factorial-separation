@@ -1,0 +1,4 @@
+* text=auto eol=lf
+certificates/* -text
+compress/*.txt -text
+results/*.txt -text

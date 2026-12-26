@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this release if you use its certificates or verification code."
+title: "A reproducible verification of Sun's factorial separation conjecture up to ten million"
+type: software
+authors:
+  - family-names: Li
+    given-names: Jiazhou
+version: "1.0.0"
+date-released: 2026-12-26
+repository-code: "https://github.com/TachibanaKanadeAngel/A210642-factorial-separation"
+url: "https://github.com/TachibanaKanadeAngel/A210642-factorial-separation/releases/tag/v1.0.0"
+keywords:
+  - A210642
+  - factorial residues
+  - finite verification
+  - Lean 4

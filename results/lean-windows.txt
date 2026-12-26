@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'MathForge.A210642.fresh_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathForge.A210642.Certificate.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathForge.A210642.Certificate.from_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathForge.A210642.Certificate.finite1024' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathForge.A210642.Certificate.small_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathForge.A210642.Certificate.finite2048' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathForge.A210642.Certificate.Split.finite10000' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathForge.A210642.Certificate.Implementation.finite100000' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ finite100000._native.native_decide.ax_1_1]

@@ -1,0 +1,8 @@
+a(1)..a(6): [2, 2, 3, 4, 5, 9]
+forward N=100000 primes=93 steps=2379910 covered=99994 missing=0 unique=1231 essential=93 max_multiplicity=12
+wilson N=100000 primes=93 covered=99994 missing=0 unique=1231 essential=93 exact_bit_comparisons=1069749
+forward N=1000000 primes=148 steps=36301074 covered=999994 missing=0 unique=1631 essential=148 max_multiplicity=18
+wilson N=1000000 primes=148 covered=999994 missing=0 unique=1631 essential=148 exact_bit_comparisons=15492052
+forward N=10000000 primes=213 steps=450608740 covered=9999994 missing=0 unique=2297 essential=213 max_multiplicity=23
+wilson N=10000000 primes=213 covered=9999994 missing=0 unique=2297 essential=213 exact_bit_comparisons=186996339
+PASS: all forward and inverse-residue witness bits agree.
